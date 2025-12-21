@@ -13,6 +13,7 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
 add_executable(MyApp
 main.cpp
+mainwindow.cpp
 )
 
 target_link_libraries(MyApp Qt6::Widgets core)
